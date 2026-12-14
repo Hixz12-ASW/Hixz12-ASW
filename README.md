@@ -18,9 +18,9 @@ I'm the builder behind **[AsWaveBy](https://github.com/AsWaveBy)** — open-sour
 
 ### Swash
 
-An English writing tool for native Chinese speakers. Currently in private development under AsWaveBy — follow along at [aswaveby.com](https://aswaveby.com).
+An English writing tool for native Chinese speakers, built under AsWaveBy. The free beta is live at [swash.aswaveby.com](https://swash.aswaveby.com), and the source is public in [AsWaveBy/Swash](https://github.com/AsWaveBy/Swash) (MIT).
 
-一款面向中文母语者的英文写作工具——不只是写对，更要写得自然、自信。目前在 AsWaveBy 内部开发中，进展见 [aswaveby.com](https://aswaveby.com)。
+一款面向中文母语者的英文写作工具——不只是写对，更要写得自然、自信。免费 beta 已上线：[swash.aswaveby.com](https://swash.aswaveby.com)；源码已在 [AsWaveBy/Swash](https://github.com/AsWaveBy/Swash) 以 MIT 许可公开。
 
 ---
 

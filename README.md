@@ -22,6 +22,12 @@ An English writing tool for native Chinese speakers, built under AsWaveBy. The f
 
 一款面向中文母语者的英文写作工具——不只是写对，更要写得自然、自信。免费 beta 已上线：[swash.aswaveby.com](https://swash.aswaveby.com)；源码已在 [AsWaveBy/Swash](https://github.com/AsWaveBy/Swash) 以 MIT 许可公开。
 
+### Tidesnip
+
+A PDF snipping tool for students, built under AsWaveBy. Snip from several PDFs and copy one long image with sources and page numbers. The free beta is live at [tidesnip.aswaveby.com](https://tidesnip.aswaveby.com) for desktop Edge and Chrome (Simplified Chinese interface; your files stay on your computer), and the source is public in [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) (MIT).
+
+一款从几份 PDF 里摘录的小工具——框选需要的内容，拼成带出处和页码的长图。免费 beta 已上线：[tidesnip.aswaveby.com](https://tidesnip.aswaveby.com)（简体中文界面，需用电脑版 Edge 或 Chrome，文件留在本机）；源码已在 [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) 以 MIT 许可公开。
+
 ---
 
 <p align="center"><em>Riding the wave, one commit at a time. 🌊</em></p>

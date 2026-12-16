@@ -24,9 +24,9 @@ An English writing tool for native Chinese speakers, built under AsWaveBy. The f
 
 ### Tidesnip
 
-A PDF snipping tool for students, built under AsWaveBy. Snip from several PDFs and copy one long image with sources and page numbers. The free beta is live at [tidesnip.aswaveby.com](https://tidesnip.aswaveby.com) for desktop Edge and Chrome (Simplified Chinese interface; your files stay on your computer), and the source is public in [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) (MIT).
+A PDF snipping tool for students, built under AsWaveBy. Snip from several PDFs and copy one long image with sources and page numbers. The free beta is live at [tidesnip.aswaveby.com](https://tidesnip.aswaveby.com) for desktop Edge and Chrome on Windows (macOS not yet tested; interface in English and Simplified Chinese; your files stay on your computer), and the source is public in [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) (MIT).
 
-一款从几份 PDF 里摘录的小工具——框选需要的内容，拼成带出处和页码的长图。免费 beta 已上线：[tidesnip.aswaveby.com](https://tidesnip.aswaveby.com)（简体中文界面，需用电脑版 Edge 或 Chrome，文件留在本机）；源码已在 [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) 以 MIT 许可公开。
+一款从几份 PDF 里摘录的小工具——框选需要的内容，拼成带出处和页码的长图。免费 beta 已上线：[tidesnip.aswaveby.com](https://tidesnip.aswaveby.com)（界面可在英文与简体中文之间切换，需用 Windows 电脑版 Edge 或 Chrome，macOS 尚未测试，文件留在本机）；源码已在 [AsWaveBy/Tidesnip](https://github.com/AsWaveBy/Tidesnip) 以 MIT 许可公开。
 
 ---
 
